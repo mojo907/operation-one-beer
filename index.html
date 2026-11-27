@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Operation: One Beer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400..700&family=Public+Sans:wght@400;600&display=swap">
+<style>
+/* Browser stand-ins for what the slide viewer does by itself */
+* { margin: 0; }
+html, body { height: 100%; background: #0B0919; overflow: hidden; counter-reset: page; }
+#stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: 0 0; }
+section { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; box-sizing: border-box; overflow: hidden; visibility: hidden; }
+section.active { visibility: visible; }
+section:not(.active) * { animation: none !important; }
+aside { display: none; }
+table { border-collapse: collapse; }
+th, td { text-align: left; padding: 0.35em 0.6em; border-bottom: 1px solid rgba(128, 128, 128, 0.45); }
+ul, ol { padding-left: 1.2em; }
+hr { border: 0; }
+x-icon { display: block; }
+video { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: #000; }
+#hint { position: fixed; left: 0; right: 0; bottom: 10px; text-align: center; font: 14px Arial, sans-serif; color: #8F88B8; }
+</style>
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<div id="stage">
+<section id="trailer">
+<video src="trailer.mp4" poster="still.jpg" controls playsinline preload="metadata" aria-label="Mock movie trailer: a puppy in a tiny suit pitches for one beer, begs with big eyes, then walks into a red and black nightclub"></video>
+</section>
+<section id="cover" data-transition="fade">
+<div class="stamp"><p class="stamp-big">1</p><p class="stamp-small">BEER ONLY</p></div>
+<p class="eyebrow">BOARD PROPOSAL Nº 001 · FRIDAY 27 NOVEMBER 2026</p>
+<h1>OPERATION:<br><span class="hl">ONE BEER</span></h1>
+<p class="lead cover-lead">A formal request for one (1) additional night out at Negro Rojo, respectfully submitted to the Chief Executive Girlfriend.</p>
+<div class="spacer"></div>
+<div class="meta">
+<div><p class="meta-k">PREPARED BY</p><p class="meta-v">Your devoted, slightly nervous partner</p></div>
+<div><p class="meta-k">DECISION NEEDED</p><p class="meta-v">Tonight, ideally before I get dressed</p></div>
+<div><p class="meta-k">CLASSIFICATION</p><p class="meta-v">Girlfriend eyes only</p></div>
+</div>
+<aside>Stand up. Clear your throat. Say “Thank you for making time for this meeting.” Do not laugh first.</aside>
+</section>
+<section id="confession" class="light num" data-transition="fade">
+<p class="eyebrow">ITEM 1 · FULL DISCLOSURE</p>
+<h2>The elephant in the room</h2>
+<div class="spacer"></div>
+<p class="shout rise">Yes. I went out <span class="pink">yesterday</span>.</p>
+<p class="lead narrow rise d2">I admit it freely, with no lawyer present. It was fun, I came home, and I still love you. Please let the record show my honesty.</p>
+<div class="spacer"></div>
+<p class="foot">OPERATION: ONE BEER · CONFIDENTIAL</p>
+<aside>Pause after “yesterday”. Look at the floor for one second. Then look up with big eyes.</aside>
+</section>
+<section id="ask" class="num" data-transition="fade">
+<p class="eyebrow">ITEM 2 · THE REQUEST</p>
+<h2>What I am humbly asking for</h2>
+<div class="split">
+<div class="col">
+<p class="lead ask-lead">I would like to play my <b>one-time bonus joker</b> and go to Negro Rojo tonight. Just tonight.</p>
+<div class="term rise d1"><p class="term-k">VALID</p><p class="term-v">Tonight only. Expires at sunrise.</p></div>
+<div class="term rise d2"><p class="term-k">PRECEDENT</p><p class="term-v">None. This does not become a habit.</p></div>
+<div class="term rise d3"><p class="term-k">REFUND</p><p class="term-v">One entire weekend together (see Item 6).</p></div>
+</div>
+<div class="joker">
+<x-icon name="Star" style="color:#B8154F; width:64px; height:64px"></x-icon>
+<p class="joker-k">BONUS</p>
+<p class="joker-big">JOKER</p>
+<p class="joker-v">Good for one (1) extra night out.</p>
+<div class="spacer"></div>
+<p class="joker-fine">Non-renewable. Non-transferable.</p>
+</div>
+</div>
+<p class="foot">OPERATION: ONE BEER · CONFIDENTIAL</p>
+<aside>Hold up an imaginary card. If you own a real joker from a deck of cards, even better.</aside>
+</section>
+<section id="why" class="light num" data-transition="fade">
+<p class="eyebrow">ITEM 3 · THE BUSINESS CASE</p>
+<h2>Why tonight, of all nights</h2>
+<div class="cards">
+<div class="card rise d1">
+<x-icon name="Star" style="color:#FFC53D; width:64px; height:64px"></x-icon>
+<p class="card-k">REASON 01</p>
+<h3>My favourite DJ is playing</h3>
+<p class="card-b">[DJ name] is at Negro Rojo for one night. For me this is basically a solar eclipse.</p>
+</div>
+<div class="card rise d2">
+<x-icon name="Users" style="color:#FFC53D; width:64px; height:64px"></x-icon>
+<p class="card-k">REASON 02</p>
+<h3>My whole class is going</h3>
+<p class="card-b">All of them. My absence would be noticed, discussed and turned into a group-chat sticker.</p>
+</div>
+<div class="card rise d3">
+<x-icon name="Clock" style="color:#FFC53D; width:64px; height:64px"></x-icon>
+<p class="card-k">REASON 03</p>
+<h3>It can’t be rescheduled</h3>
+<p class="card-b">I looked into moving it to a quiet Tuesday. Negro Rojo did not return my calls.</p>
+</div>
+</div>
+<p class="foot">OPERATION: ONE BEER · CONFIDENTIAL</p>
+<aside>Count the three reasons on your fingers. Say “solar eclipse” very seriously.</aside>
+</section>
+<section id="beer" class="amber num" data-transition="fade">
+<p class="eyebrow">ITEM 4 · THE BEVERAGE BUDGET</p>
+<h2>How much I plan to drink</h2>
+<div class="split">
+<div class="one-wrap"><p class="giant rise">1</p></div>
+<div class="col">
+<p class="lead beer-lead"><b>One beer.</b> Singular. The loneliest number, and I have made my peace with it.</p>
+<table class="budget">
+<tr><th>Drink</th><th class="qty">Approved quantity</th></tr>
+<tr><td>Beer</td><td class="qty">1</td></tr>
+<tr><td>Shots</td><td class="qty">0</td></tr>
+<tr><td>“Okay, last one” beers</td><td class="qty">0</td></tr>
+<tr><td>Glasses of water</td><td class="qty">Unlimited</td></tr>
+</table>
+</div>
+</div>
+<p class="foot">OPERATION: ONE BEER · CONFIDENTIAL</p>
+<aside>Hold up one finger for the entire slide. Do not lower it until the next slide.</aside>
+</section>
+<section id="risks" class="num" data-transition="fade">
+<p class="eyebrow">ITEM 5 · RISK ASSESSMENT</p>
+<h2>What could go wrong, and why it won’t</h2>
+<table class="risk-table">
+<tr class="risk-head"><th class="c-risk">Risk</th><th class="c-odds">Likelihood</th><th>My plan</th></tr>
+<tr><td>A second beer appears</td><td>Very low</td><td>I say “no thanks” like an adult. I have rehearsed.</td></tr>
+<tr><td>I forget to text you</td><td>Low</td><td>A text on arrival, a text on departure. Selfies on request.</td></tr>
+<tr><td>I come home at sunrise</td><td>Low</td><td>Home by [__:__]. You set the time, I obey it.</td></tr>
+<tr><td>The DJ plays “one more”</td><td>Certain</td><td>Unavoidable. I will dance responsibly.</td></tr>
+<tr><td>I’m a zombie tomorrow</td><td>None</td><td>One beer. I’ll be fresh, charming and all yours.</td></tr>
+</table>
+<p class="foot">OPERATION: ONE BEER · CONFIDENTIAL</p>
+<aside>Read the “Certain” row with a straight face. Let her fill in the home time herself: it is a strong closing move.</aside>
+</section>
+<section id="weekend" class="light num" data-transition="fade">
+<p class="eyebrow">ITEM 6 · WHAT YOU GET IN RETURN</p>
+<h2>The weekend that is entirely yours</h2>
+<div class="days">
+<div class="day rise d1"><p class="day-k">SATURDAY</p><p class="day-v">All day. Together.</p><p class="day-b">No class, no DJ, no plans except you.</p></div>
+<div class="day rise d2"><p class="day-k">SUNDAY</p><p class="day-v">All day. Together. Again.</p><p class="day-b">Same deal, with a slower morning.</p></div>
+</div>
+<div class="perks">
+<p class="perk">You pick the film</p>
+<p class="perk">I make breakfast</p>
+<p class="perk">My phone stays in my pocket</p>
+</div>
+<p class="lead">Your return on investment: <b>one evening out, two full days in.</b></p>
+<p class="foot">OPERATION: ONE BEER · CONFIDENTIAL</p>
+<aside>This is the real offer, so slow down here and mean it.</aside>
+</section>
+<section id="compare" class="num" data-transition="fade">
+<p class="eyebrow">ITEM 7 · SCENARIO ANALYSIS</p>
+<h2>Two versions of tonight</h2>
+<div class="cards">
+<div class="scenario rise d1">
+<h3>If I stay home</h3>
+<ul>
+<li>Deep sighs every few minutes</li>
+<li>Silent scrolling through my class’s stories</li>
+<li>“What song do you think is on right now?”</li>
+<li>A sulk I will firmly deny</li>
+</ul>
+</div>
+<div class="scenario go rise d2">
+<h3>If I go to Negro Rojo</h3>
+<ul>
+<li>One beer, an unreasonable amount of dancing</li>
+<li>Home on time, smelling faintly of fog machine</li>
+<li>In an excellent mood all weekend</li>
+<li>Telling everyone how great you are</li>
+</ul>
+</div>
+</div>
+<p class="foot">OPERATION: ONE BEER · CONFIDENTIAL</p>
+<aside>Act out the deep sigh. Commit to it.</aside>
+</section>
+<section id="promise" class="light num" data-transition="fade">
+<p class="eyebrow">ITEM 8 · THE CONTRACT</p>
+<h2>What I solemnly swear</h2>
+<div class="split">
+<div class="col">
+<ol class="oath">
+<li>One beer. Not “one beer” in air quotes.</li>
+<li>A text when I arrive and a text when I leave.</li>
+<li>Home by [__:__], door closed quietly.</li>
+<li>Saturday and Sunday are yours, all day.</li>
+</ol>
+</div>
+<div class="sign rise d2">
+<p class="sign-k">SIGNED</p>
+<hr>
+<p class="sign-v">Me, hopeful</p>
+<p class="sign-k">APPROVED</p>
+<hr>
+<p class="sign-v last">You, generous and wise</p>
+</div>
+</div>
+<p class="foot">OPERATION: ONE BEER · CONFIDENTIAL</p>
+<aside>Put your hand on your heart. Offer her a pen.</aside>
+</section>
+<section id="vote" class="num">
+<p class="eyebrow">ITEM 9 · THE VOTE</p>
+<h2>Please select one option</h2>
+<div class="option rise d1"><div class="box"></div><p class="option-t">Yes</p></div>
+<div class="option rise d2"><div class="box"></div><p class="option-t">Yes, but kiss me first</p></div>
+<div class="option rise d3"><div class="box"></div><p class="option-t">Yes, and you owe me brunch</p></div>
+<p class="small-print fragment">* The option “No” was removed due to budget cuts.</p>
+<p class="lead thanks">Thank you for your time. I love you. Please say yes.</p>
+<p class="foot">OPERATION: ONE BEER · CONFIDENTIAL</p>
+<aside>Click once more to reveal the small print. Then stop talking and wait.</aside>
+</section>
+</div>
+<p id="hint">Arrow keys or tap the right side to continue</p>
+<script>
+// Line icons the slide viewer normally draws for <x-icon>
+var ICONS = {
+  Star: '<path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/>',
+  Users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17.5 14c2.4.3 4 2.2 4 5"/>',
+  Clock: '<circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2.5"/>'
+};
+document.querySelectorAll('x-icon').forEach(function (el) {
+  el.innerHTML = '<svg viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + (ICONS[el.getAttribute('name')] || '') + '</svg>';
+});
+
+var slides = Array.prototype.slice.call(document.querySelectorAll('section'));
+var stage = document.getElementById('stage');
+var video = document.querySelector('video');
+var current = 0;
+
+function fit() {
+  var s = Math.min(innerWidth / 1920, innerHeight / 1080);
+  stage.style.transform = 'scale(' + s + ') translate(-50%, -50%)';
+}
+function show(n) {
+  current = Math.max(0, Math.min(slides.length - 1, n));
+  slides.forEach(function (el, i) { el.classList.toggle('active', i === current); });
+  if (current !== 0) video.pause();
+  history.replaceState(null, '', '#' + (current + 1));
+}
+function next() {
+  var hidden = slides[current].querySelector('.fragment:not(.visible)');
+  if (hidden) hidden.classList.add('visible'); else show(current + 1);
+}
+function prev() { show(current - 1); }
+
+addEventListener('resize', fit);
+addEventListener('keydown', function (e) {
+  if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown' || e.key === 'Enter') { e.preventDefault(); next(); }
+  if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); prev(); }
+});
+addEventListener('click', function (e) {
+  if (e.target === video) return; // the video keeps its own play and pause clicks
+  if (e.clientX < innerWidth / 3) prev(); else next();
+});
+fit();
+show((parseInt(location.hash.slice(1), 10) || 1) - 1);
+</script>
+</body>
+</html>
