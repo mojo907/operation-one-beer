@@ -186,6 +186,10 @@ video { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; back
 <p class="foot">OPERATION: ONE BEER · CONFIDENTIAL</p>
 <aside>Click once more to reveal the small print. Then stop talking and wait.</aside>
 </section>
+<section id="yes">
+<video src="dance.mp4" poster="dance-still.jpg" controls loop playsinline preload="metadata" aria-label="A chihuahua in a tiny suit dancing in a red and black nightclub"></video>
+<p class="caption">Me, the second you say yes</p>
+</section>
 </div>
 <p id="hint">Arrow keys or tap the right side to continue</p>
 <script>
@@ -201,7 +205,7 @@ document.querySelectorAll('x-icon').forEach(function (el) {
 
 var slides = Array.prototype.slice.call(document.querySelectorAll('section'));
 var stage = document.getElementById('stage');
-var video = document.querySelector('video');
+var videos = document.querySelectorAll('video');
 var current = 0;
 
 function fit() {
@@ -211,7 +215,7 @@ function fit() {
 function show(n) {
   current = Math.max(0, Math.min(slides.length - 1, n));
   slides.forEach(function (el, i) { el.classList.toggle('active', i === current); });
-  if (current !== 0) video.pause();
+  videos.forEach(function (v) { if (!slides[current].contains(v)) v.pause(); });
   history.replaceState(null, '', '#' + (current + 1));
 }
 function next() {
@@ -226,7 +230,7 @@ addEventListener('keydown', function (e) {
   if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); prev(); }
 });
 addEventListener('click', function (e) {
-  if (e.target === video) return; // the video keeps its own play and pause clicks
+  if (e.target.tagName === 'VIDEO') return; // a video keeps its own play and pause clicks
   if (e.clientX < innerWidth / 3) prev(); else next();
 });
 fit();
